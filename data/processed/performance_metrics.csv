@@ -1,0 +1,11 @@
+scheme_code,scheme_name,amc,category,cagr_1y,cagr_3y,cagr_5y,sharpe,sortino,beta,alpha_annual_pct,max_drawdown_pct,var_95_pct,var_99_pct,cvar_95_pct,calmar_ratio,total_records
+100170,Franklin India Bluechip Fund - Direct Plan - Growth,Franklin Templeton MF,Large Cap,31.63,20.52,12.52,0.421,0.6235,0.7971,2.5872,-26.35,-1.6351,-2.392,-2.1135,0.7789,1500
+100356,SBI Blue Chip Fund - Direct Plan - Growth,SBI Mutual Fund,Large Cap,10.06,1.93,7.35,0.1196,0.1678,0.7896,-2.0699,-34.91,-1.6913,-2.5227,-2.1946,0.0554,1500
+101206,HDFC Top 100 Fund - Direct Plan - Growth,HDFC Mutual Fund,Large Cap,33.58,18.96,17.75,0.6525,0.9916,1.1176,4.5322,-14.32,-1.5474,-2.2709,-2.0298,1.3242,1500
+118989,ICICI Prudential Bluechip Fund - Direct Plan - Growth,ICICI Prudential MF,Large Cap,4.24,12.79,5.88,-0.0214,-0.0307,0.7625,-4.0954,-24.92,-1.6564,-2.3963,-2.1501,0.5133,1500
+119551,Mirae Asset Large Cap Fund - Direct Plan - Growth,Mirae Asset MF,Large Cap,11.62,18.31,15.88,0.4021,0.5931,0.9039,1.6949,-22.01,-1.5453,-2.4407,-2.1175,0.8319,1500
+120465,Kotak Flexicap Fund - Direct Plan - Growth,Kotak Mahindra MF,Flexi Cap,36.24,5.16,16.02,0.435,0.6526,1.0513,1.5696,-29.19,-1.6166,-2.3757,-2.0804,0.1769,1500
+120503,Axis Bluechip Fund - Direct Plan - Growth,Axis Mutual Fund,Large Cap,32.28,24.6,16.22,0.6797,1.0292,0.9039,5.7363,-26.54,-1.5194,-2.2998,-1.9848,0.9269,1500
+120586,Nippon India Large Cap Fund - Direct Plan - Growth,Nippon India MF,Large Cap,20.18,18.68,8.17,-0.0842,-0.1229,0.4519,-3.5401,-35.14,-1.6366,-2.5007,-2.1133,0.5317,1500
+122639,Parag Parikh Flexi Cap Fund - Direct Plan - Growth,PPFAS Mutual Fund,Flexi Cap,17.07,8.64,10.31,0.8006,1.1791,1.4614,5.312,-16.92,-1.5734,-2.4912,-2.152,0.5108,1500
+135781,DSP Equity Fund - Direct Plan - Growth,DSP Mutual Fund,Multi Cap,6.46,-4.02,4.0,0.0972,0.1414,1.0842,-3.8618,-29.58,-1.6172,-2.3785,-2.1081,-0.1357,1500

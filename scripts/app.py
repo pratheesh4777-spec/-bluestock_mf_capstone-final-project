@@ -177,8 +177,8 @@ elif page == "⚖ Performance":
         m = m[m["scheme_name"].isin(sel_funds)]
 
     st.subheader("League Table")
-    display_cols = ["scheme_name","category","cagr_1y_pct","cagr_3y_pct","cagr_5y_pct",
-                    "sharpe","sortino","beta","max_drawdown_pct","calmar"]
+    display_cols = ["scheme_name","category","cagr_1y","cagr_3y","cagr_5y",
+                    "sharpe","sortino","beta","max_drawdown_pct","calmar_ratio"]
     st.dataframe(
         m[[c for c in display_cols if c in m.columns]].sort_values("sharpe", ascending=False),
         width='stretch', hide_index=True,
@@ -186,10 +186,11 @@ elif page == "⚖ Performance":
 
     col1, col2 = st.columns(2)
     with col1:
-        fig = px.scatter(m.dropna(subset=["sharpe","cagr_3y_pct"]),
-                         x="cagr_3y_pct", y="sharpe", color="category",
-                         size=m.dropna(subset=["sharpe","cagr_3y_pct"])["max_drawdown_pct"].abs(),
+        fig = px.scatter(m.dropna(subset=["sharpe","cagr_3y"]),
+                         x="cagr_3y", y="sharpe", color="category",
+                         size=m.dropna(subset=["sharpe","cagr_3y"])["max_drawdown_pct"].abs(),
                          hover_name="scheme_name",
+                         labels={"cagr_3y":"CAGR 3Y (%)","sharpe":"Sharpe Ratio"},
                          title="Sharpe vs CAGR 3Y")
         st.plotly_chart(fig, width='stretch')
 

@@ -16,11 +16,19 @@ Metrics computed:
   - Calmar Ratio         → CAGR / |Max Drawdown|
 """
 
+import logging
 import sqlite3
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
+
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s  %(levelname)-8s  %(message)s",
+    datefmt="%Y-%m-%d %H:%M:%S",
+)
+log = logging.getLogger(__name__)
 
 BASE_DIR    = Path(__file__).resolve().parent.parent
 DB_PATH     = BASE_DIR / "data" / "db" / "bluestock_mf.db"
@@ -149,8 +157,8 @@ def main():
     metrics_df = pd.DataFrame(rows)
     out_path   = PROC_DIR / "performance_metrics.csv"
     metrics_df.to_csv(out_path, index=False)
-    print(f"Saved metrics → {out_path}")
-    print(metrics_df.to_string(index=False))
+    log.info("Saved metrics → %s", out_path)
+    log.info("Performance summary:\n%s", metrics_df.to_string(index=False))
     return metrics_df
 
 

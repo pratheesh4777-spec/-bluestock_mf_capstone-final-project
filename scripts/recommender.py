@@ -14,8 +14,17 @@ import argparse
 import sqlite3
 from pathlib import Path
 
+import logging
+
 import numpy as np
 import pandas as pd
+
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s  %(levelname)-8s  %(message)s",
+    datefmt="%Y-%m-%d %H:%M:%S",
+)
+log = logging.getLogger(__name__)
 
 BASE_DIR   = Path(__file__).resolve().parent.parent
 DB_PATH    = BASE_DIR / "data" / "db" / "bluestock_mf.db"
@@ -128,8 +137,8 @@ def main():
     args = parser.parse_args()
 
     recs = recommend(args.risk, args.category, args.top)
-    print(f"\nTop {args.top} recommendations  (risk={args.risk}, category='{args.category}'):\n")
-    print(recs.to_string(index=False))
+    log.info("Top %d recommendations  (risk=%s, category='%s'):\n%s",
+             args.top, args.risk, args.category, recs.to_string(index=False))
 
 
 if __name__ == "__main__":
